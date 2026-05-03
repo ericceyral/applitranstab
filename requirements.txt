@@ -1,0 +1,5 @@
+librosa>=0.10.0
+sounddevice>=0.4.6
+pydub>=0.25.1
+scipy>=1.9.0
+numpy>=1.21.0
